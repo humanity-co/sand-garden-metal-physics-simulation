@@ -31,4 +31,4 @@ A macOS sandbox physics simulation engine built on Apple Metal. It processes gra
 ---
 
 ## License
-This project is proprietary and confidential. Property of Humanity Co.
+This project is proprietary and confidential. 
